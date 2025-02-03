@@ -77,7 +77,7 @@ Provide additional context, traceability, and organization.
 
 ```
 <!-- TOC --><a name="example"></a>
-### Example
+### Ejemplo
 
 ```
 feat(user-profile): Add avatar upload feature #123
