@@ -1,6 +1,15 @@
 <!-- TOC --><a name="gestion-de-la-configuracion"></a>  
 # Gestión de la Configuración  
 
+## **Portada**
+
+**Universidad de Sevilla**  
+**Escuela Técnia Superior de Ingeniería Informática**  
+**Ingeniería de Software y Práctica Profesional (ISPP)**  
+**Curso 2024-25**  
+
+---
+
 ## Tabla de Contenidos  
 - [Gestión de la Configuración](#gestion-de-la-configuracion)  
    * [Estándares de Codificación](#estandares-de-codificacion)  
