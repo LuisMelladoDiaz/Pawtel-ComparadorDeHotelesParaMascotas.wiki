@@ -40,6 +40,48 @@ La plantilla que utilizaremos, siguiendo las mejores prácticas, será la siguie
 [cuerpo opcional]
 [pie opcional]
 ```
+
+### Explicación
+
+```
+### type
+# feat (new functionality)
+# fix (bug fix)
+# refactor (code refacoring)
+# docs (updating documentation)
+# test (addition or update of tests)
+# style (formatting and aesthetic improvements)
+
+### scope (optional)
+Represents a specific area or component of your project that the commit affects. 
+
+### issue description
+# Brief description of the problem.
+# Written in the imperative -use add instead of adds or added
+# Refer to the issue using #id.
+
+### body (optional)
+# Write a body in case the issue description is not enough.
+
+### footer (optional)
+Provide additional context, traceability, and organization. 
+
+```
+<!-- TOC --><a name="example"></a>
+### Example
+
+```
+feat(user-profile): Add avatar upload feature #123
+
+Adds a new feature to allow users to upload their profile avatars. 
+This commit includes frontend and backend changes to support avatar upload functionality.
+
+Co-authored-by: John Doe <johndoe@example.com>
+Reviewed-by: Jane Smith <janesmith@example.com>
+Tested-by: Alex Johnson <alex.johnson@example.com>
+Signed-off-by: Developer Name <developer@example.com>er Name <developer@example.com>
+
+```
 ## Estrategia de Ramas, GitFlow  
 
 ### Introducción  
