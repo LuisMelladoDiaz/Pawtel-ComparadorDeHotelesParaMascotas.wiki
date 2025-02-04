@@ -7,19 +7,6 @@
 
 ---
 
-
-## Índice
-1. [Tabla de Versiones](#tabla-de-versiones)
-2. [Miembros del Equipo](#miembros-del-equipo)
-
----
-
-## Tabla de Versiones
-
-| Versión | Fecha | Descripción | Autor |
-|---------|------------|-------------|--------|
-| 1.0 | 02/02/2025 | Versión inicial del documento | Luis Mellado Díaz |
-
 ## Miembros del Equipo
 
 | Nombre | Correo Electrónico | Usuario |
