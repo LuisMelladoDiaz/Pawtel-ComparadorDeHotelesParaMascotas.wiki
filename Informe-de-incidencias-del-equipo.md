@@ -1,4 +1,4 @@
-# **Diario de Incidencias**
+# **Informe de incidencias del equipo**
 
 ## **Portada**
 
